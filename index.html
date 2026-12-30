@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Financial Engine - Entrepreneurship Course</title>
+    <title>Financial Engine - Start Here</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,79 +11,58 @@
         <div class="container">
             <a href="index.html" class="nav-brand">Financial Engine</a>
             <ul class="nav-menu">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="archetype_selector.html">Archetype Selector</a></li>
-                <li><a href="templates.html">Templates</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Start Here</a></li>
+                <li><a href="archetype_selector.html">1. Archetypes</a></li>
+                <li><a href="business_model.html">2. Business Model</a></li>
+                <li><a href="financial_model.html">3. Financial Model</a></li>
+                <li><a href="deliverables.html">Deliverables</a></li>
             </ul>
         </div>
     </nav>
 
-    <section class="hero">
+    <header class="page-header">
         <div class="container">
-            <div class="hero-content">
-                <h1>Financial Engine</h1>
-                <p class="hero-subtitle">Build Financial Models for Your Entrepreneurial Venture</p>
-                <p class="hero-description">
-                    A comprehensive financial modeling tool designed for entrepreneurship students.
-                    Select your business archetype, download templates, and create professional
-                    financial projections for your venture.
-                </p>
-                <div class="cta-buttons">
-                    <a href="archetype_selector.html" class="btn btn-primary">Get Started</a>
-                    <a href="templates.html" class="btn btn-secondary">Download Templates</a>
-                </div>
-            </div>
+            <h1>Financial Engine</h1>
+            <p>Work out how a venture makes money, then build the numbers behind it</p>
         </div>
-    </section>
+    </header>
 
-    <section class="features">
-        <div class="container">
-            <h2>What's Included</h2>
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🎯</div>
-                    <h3>Interactive Archetype Selector</h3>
-                    <p>Choose from five business archetypes including DTC, SaaS, Service, Mobility, and Healthcare to get customized data packets.</p>
-                    <a href="archetype_selector.html" class="feature-link">Explore Archetypes →</a>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📊</div>
-                    <h3>Financial Engine Template</h3>
-                    <p>Professional Excel template with pre-built formulas and worksheets for creating comprehensive financial models.</p>
-                    <a href="templates.html" class="feature-link">Download Template →</a>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📚</div>
-                    <h3>Business Data Packets</h3>
-                    <p>Detailed data packets for each archetype with industry benchmarks, metrics, and assumptions.</p>
-                    <a href="templates.html" class="feature-link">View All Packets →</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main class="content-section">
+        <div class="container prose">
+            <h2>How it works</h2>
+            <ol class="path">
+                <li>
+                    <h3><a href="archetype_selector.html">Choose an archetype</a></h3>
+                    <p>Compare five ventures and pick one. Each has a data packet with market figures, prices and cost benchmarks.</p>
+                </li>
+                <li>
+                    <h3><a href="business_model.html">Map the business model</a></h3>
+                    <p>Set out who pays, what for, and what it takes to deliver. This gives you the list of revenues and costs, without any numbers yet.</p>
+                </li>
+                <li>
+                    <h3><a href="financial_model.html">Build the financial model</a></h3>
+                    <p>Put numbers on that structure, project five years, and test what happens when your assumptions are wrong.</p>
+                </li>
+            </ol>
+            <p>See <a href="deliverables.html">Deliverables</a> for what to hand in. Your instructor will confirm which parts apply to your class and when they are due.</p>
+            <p><a href="archetype_selector.html" class="btn btn-primary">Choose an archetype</a></p>
 
-    <section class="how-it-works">
-        <div class="container">
-            <h2>How It Works</h2>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h3>Select Your Archetype</h3>
-                    <p>Use the interactive selector to choose the business model that best fits your venture idea.</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h3>Download Materials</h3>
-                    <p>Get your archetype-specific data packet and the Financial Engine Excel template.</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h3>Build Your Model</h3>
-                    <p>Use the data packet assumptions and template to create your financial projections.</p>
-                </div>
+            <h2>The four models</h2>
+            <p>Every business generates cash returns through four connected models. Each one explains one ratio, and together they give the cash return on equity (CROE).</p>
+            <p class="formula">CROE = (Cash / Profit) × (Profit / Income) × (Income / Assets) × (Assets / Equity)</p>
+            <div class="table-wrap">
+            <table>
+                <thead><tr><th>Model</th><th>Ratio</th><th>The question it answers</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Revenue</strong></td><td>Income / Assets</td><td>How much revenue do the assets generate?</td></tr>
+                    <tr><td><strong>Cost</strong></td><td>Profit / Income</td><td>How much of that revenue is left after costs?</td></tr>
+                    <tr><td><strong>Cash</strong></td><td>Cash / Profit</td><td>When does profit turn into cash?</td></tr>
+                    <tr><td><strong>Investment</strong></td><td>Assets / Equity</td><td>How are the assets funded?</td></tr>
+                </tbody>
+            </table>
             </div>
         </div>
-    </section>
+    </main>
 
     <footer>
         <div class="container">

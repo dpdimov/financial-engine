@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build the Financial Model - Financial Engine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">Financial Engine</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Start Here</a></li>
+                <li><a href="archetype_selector.html">1. Archetypes</a></li>
+                <li><a href="business_model.html">2. Business Model</a></li>
+                <li><a href="financial_model.html" class="active" aria-current="page">3. Financial Model</a></li>
+                <li><a href="deliverables.html">Deliverables</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Build the Financial Model</h1>
+            <p>Put numbers on your structure and project five years</p>
+        </div>
+    </header>
+
+    <main class="content-section">
+        <div class="container prose">
+            <p>The Financial Model tool turns your assumptions into a profit and loss statement, cash flow and balance sheet. If you would rather build your own spreadsheet, that is fine too: see <a href="#spreadsheet">using a spreadsheet</a>.</p>
+            <p><a href="https://financial-tools-ent.vercel.app/financial-model/" class="btn btn-primary" target="_blank" rel="noopener">Open the Financial Model tool</a></p>
+            <p>Choose <strong>Load Saved Model</strong> and select the starter file from the Business Model builder. All amounts start at zero, so every number in your model is one you chose.</p>
+
+            <h2>Fill in the four steps</h2>
+            <div class="table-wrap">
+            <table>
+                <thead><tr><th>Step in the tool</th><th>Financial Engine model</th><th>What you enter</th></tr></thead>
+                <tbody>
+                    <tr><td>1. Revenue Model</td><td>Revenue</td><td>Price, purchase frequency, starting customers, growth, churn and the first month of revenue</td></tr>
+                    <tr><td>2. Operating Assets</td><td>Investment and Cost</td><td>Equipment you buy, plus people, rent and other running costs</td></tr>
+                    <tr><td>3. Variable Costs</td><td>Cost</td><td>Costs that rise with sales, as a percentage of revenue</td></tr>
+                    <tr><td>4. Funding &amp; Working Capital</td><td>Investment and Cash</td><td>Starting cash, equity, debt, and how long customers take to pay</td></tr>
+                </tbody>
+            </table>
+            </div>
+
+            <h2>Watch out for</h2>
+            <ul>
+                <li><strong>Save often.</strong> The tool does not save automatically, and refreshing the page loses your work. <strong>Save</strong> downloads a file you can load again or share.</li>
+                <li><strong>Customer growth is monthly.</strong> 5% a month is about 80% a year.</li>
+                <li><strong>Customers can be vehicles or vans.</strong> For VeloCity, enter vehicles as customers, rides per day as units, and operating days per year as frequency.</li>
+                <li><strong>Things you buy are fixed assets.</strong> The starter file lists every fixed item as a monthly cost. Re-enter vehicles or equipment as fixed assets, and add replacements as new assets with a later start month.</li>
+                <li><strong>There are no seasons.</strong> Revenue is spread evenly across the year. If yours is seasonal, say in your assumptions note how low cash could fall in the quiet months.</li>
+                <li><strong>The £ sign is only a label.</strong> If your data packet is in euros, enter euros throughout and say so.</li>
+            </ul>
+
+            <h2>Test your assumptions</h2>
+            <p>Use <strong>Scenario Explorer</strong> to change one thing at a time, and <strong>Monte Carlo</strong> to see the range of outcomes when several things vary. Start with your most critical assumptions: how wrong can each one be before you run out of cash?</p>
+
+            <h2 id="croe">Calculate cash return on equity</h2>
+            <p>In <strong>5-Year Projections</strong>, choose <strong>Export CSV</strong> and open the file in a spreadsheet. For each year, take these rows:</p>
+            <div class="table-wrap">
+            <table>
+                <thead><tr><th>Ratio</th><th>Divide</th><th>By</th></tr></thead>
+                <tbody>
+                    <tr><td>Cash / Profit</td><td>Net Cash from Operations</td><td>Net Income</td></tr>
+                    <tr><td>Profit / Income</td><td>Net Income</td><td>Revenue</td></tr>
+                    <tr><td>Income / Assets</td><td>Revenue</td><td>Total Assets</td></tr>
+                    <tr><td>Assets / Equity</td><td>Total Assets</td><td>Total Equity</td></tr>
+                </tbody>
+            </table>
+            </div>
+            <p>Multiply the four ratios to get CROE. In loss-making years, or when total equity is negative, the separate ratios can be misleading. Explain what is happening rather than relying on the number.</p>
+
+            <h2 id="spreadsheet">Using a spreadsheet</h2>
+            <p>Your own spreadsheet should do the same job:</p>
+            <ul>
+                <li>keep assumptions in one place, separate from calculations</li>
+                <li>use formulas, so that changing an assumption updates everything</li>
+                <li>cover five years, including the period before revenue starts</li>
+                <li>show profit, cash flow and a balance sheet that balances</li>
+                <li>calculate the four ratios and CROE for each year</li>
+            </ul>
+            <p>You can also start from the tool's CSV export. It contains results only, not formulas.</p>
+
+            <h2>More help</h2>
+            <p>The <a href="https://financial-tools-ent.vercel.app/guide/" target="_blank" rel="noopener">student guide</a> explains how each tool works. The <a href="https://financial-tools-ent.vercel.app/cash-management/" target="_blank" rel="noopener">Cash Flow</a> tool shows why profit and cash differ, and <a href="https://financial-tools-ent.vercel.app/cap-table/" target="_blank" rel="noopener">Cap Table</a> shows how funding rounds affect ownership.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Financial Engine - Entrepreneurial Finance Course Materials</p>
+        </div>
+    </footer>
+</body>
+</html>

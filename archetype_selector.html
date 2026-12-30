@@ -3,114 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Financial Engine Project - Venture Archetypes</title>
+    <title>Choose an Archetype - Financial Engine</title>
+    <link rel="stylesheet" href="styles.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            overflow: hidden;
-        }
-
-        .header {
-            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
-            color: white;
-            padding: 40px;
-            text-align: center;
-        }
-
-        .header h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-
-        .header p {
-            font-size: 1.2em;
-            opacity: 0.9;
-        }
-
-        .framework-intro {
-            background: #f8f9fa;
-            padding: 30px 40px;
-            border-bottom: 3px solid #667eea;
-        }
-
-        .framework-intro h2 {
-            color: #1e3c72;
-            margin-bottom: 15px;
-            font-size: 1.8em;
-        }
-
-        .dupont-formula {
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            margin: 20px 0;
-            border-left: 4px solid #667eea;
-            font-family: 'Courier New', monospace;
-            font-size: 0.95em;
-            overflow-x: auto;
-        }
-
-        .four-models {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-            margin: 20px 0;
-        }
-
-        .model-box {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 15px;
-            border-radius: 10px;
-            text-align: center;
-        }
-
-        .model-box h3 {
-            font-size: 1.1em;
-            margin-bottom: 5px;
-        }
-
-        .model-box p {
-            font-size: 0.9em;
-            opacity: 0.9;
-        }
-
-        .content {
-            padding: 40px;
-        }
-
-        .section {
-            margin-bottom: 40px;
-        }
-
-        .section h2 {
-            color: #1e3c72;
-            margin-bottom: 20px;
-            font-size: 2em;
-            border-bottom: 3px solid #667eea;
-            padding-bottom: 10px;
-        }
-
         .archetype-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -122,13 +17,11 @@
             background: #f8f9fa;
             border-radius: 15px;
             padding: 25px;
-            cursor: pointer;
             transition: all 0.3s ease;
             border: 3px solid transparent;
         }
 
         .archetype-card:hover {
-            transform: translateY(-5px);
             box-shadow: 0 10px 30px rgba(0,0,0,0.15);
             border-color: #667eea;
         }
@@ -217,92 +110,6 @@
             margin: 5px 5px 5px 0;
         }
 
-        .download-section {
-            background: #f8f9fa;
-            padding: 30px;
-            border-radius: 15px;
-            margin-top: 30px;
-        }
-
-        .download-section h3 {
-            color: #1e3c72;
-            margin-bottom: 15px;
-            font-size: 1.5em;
-        }
-
-        .download-buttons {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
-
-        .btn {
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            display: inline-block;
-            cursor: pointer;
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
-        }
-
-        .btn-secondary {
-            background: white;
-            color: #667eea;
-            border: 2px solid #667eea;
-        }
-
-        .btn-secondary:hover {
-            background: #667eea;
-            color: white;
-        }
-
-        .timeline {
-            background: #f8f9fa;
-            padding: 30px;
-            border-radius: 15px;
-            margin-top: 20px;
-        }
-
-        .timeline h3 {
-            color: #1e3c72;
-            margin-bottom: 20px;
-            font-size: 1.5em;
-        }
-
-        .timeline-item {
-            display: flex;
-            margin-bottom: 20px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid #ddd;
-        }
-
-        .timeline-item:last-child {
-            border-bottom: none;
-        }
-
-        .timeline-date {
-            min-width: 120px;
-            font-weight: 700;
-            color: #667eea;
-        }
-
-        .timeline-content h4 {
-            color: #1e3c72;
-            margin-bottom: 5px;
-        }
-
         .comparison-table {
             width: 100%;
             border-collapse: collapse;
@@ -329,146 +136,107 @@
             background: #f8f9fa;
         }
 
-        @media (max-width: 768px) {
-            .header h1 {
-                font-size: 1.8em;
-            }
-
-            .archetype-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .four-models {
-                grid-template-columns: 1fr;
-            }
+        .archetype-grid {
+            align-items: start;
         }
 
-        .info-box {
-            background: #e3f2fd;
-            border-left: 4px solid #2196f3;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 5px;
+        .archetype-card {
+            scroll-margin-top: 90px;
         }
 
-        .info-box strong {
-            color: #1976d2;
+        .archetype-card.selected {
+            grid-column: 1 / -1;
         }
 
-        /* Navigation Styles */
-        .navbar {
-            background-color: #2c3e50;
-            color: white;
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .navbar .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
+        .archetype-actions {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
         }
 
-        .nav-brand {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: white;
-        }
-
-        .nav-menu {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-        }
-
-        .nav-menu a {
-            color: white;
-            text-decoration: none;
-            transition: color 0.3s;
-            font-weight: 500;
-        }
-
-        .nav-menu a:hover,
-        .nav-menu a.active {
-            color: #3498db;
-        }
-
-        @media (max-width: 768px) {
-            .nav-menu {
-                gap: 1rem;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-
-            .navbar .nav-container {
-                flex-direction: column;
-                gap: 1rem;
-            }
+        .archetype-actions .btn {
+            padding: 0.6rem 1.1rem;
         }
     </style>
 </head>
 <body>
     <nav class="navbar">
-        <div class="nav-container">
+        <div class="container">
             <a href="index.html" class="nav-brand">Financial Engine</a>
             <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="archetype_selector.html" class="active">Archetype Selector</a></li>
-                <li><a href="templates.html">Templates</a></li>
+                <li><a href="index.html">Start Here</a></li>
+                <li><a href="archetype_selector.html" class="active" aria-current="page">1. Archetypes</a></li>
+                <li><a href="business_model.html">2. Business Model</a></li>
+                <li><a href="financial_model.html">3. Financial Model</a></li>
+                <li><a href="deliverables.html">Deliverables</a></li>
             </ul>
         </div>
     </nav>
 
-    <div class="container">
-        <div class="header">
-            <h1>Building the Financial Engine</h1>
+    <header class="page-header">
+        <div class="container">
+            <h1>Choose an Archetype</h1>
+            <p>Five ventures, each with a different financial engine</p>
         </div>
+    </header>
 
-        <div class="framework-intro">
-            <h2>Understanding the Financial Engine</h2>
-            <p>Every business generates cash returns through four interconnected models. Your group assignment is to build, analyze, and document these models for one of the venture archetypes below.</p>
-            
-            <div class="dupont-formula">
-                <strong>Cash Return on Equity = (Cash/Profit) × (Profit/Income) × (Income/Assets) × (Assets/Equity)</strong>
-            </div>
-
-            <div class="four-models">
-                <div class="model-box">
-                    <h3>Cash Model</h3>
-                    <p>Working Capital Management</p>
-                </div>
-                <div class="model-box">
-                    <h3>Cost Model</h3>
-                    <p>Margin Structure</p>
-                </div>
-                <div class="model-box">
-                    <h3>Revenue Model</h3>
-                    <p>Asset Productivity</p>
-                </div>
-                <div class="model-box">
-                    <h3>Investment Model</h3>
-                    <p>Capital Structure</p>
-                </div>
-            </div>
-
-            <div class="info-box">
-                <strong>Assignment Structure:</strong> You'll work through two milestones: (1) Engine Blueprint - visual diagram showing how the four models interconnect, and (2) The Functioning Engine - complete spreadsheet model with assumptions documentation.
-            </div>
-        </div>
-
-        <div class="content">
+    <main class="content-section">
+        <div class="container">
             <section class="section">
-                <h2>Choose Your Venture Archetype</h2>
-                <p>Select one of the five pre-designed venture concepts below. Each archetype is carefully designed to be modelable while offering sufficient complexity and strategic choice. Click on a card to see full details.</p>
+                <h2>Compare the five</h2>
+                <div class="table-wrap">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Archetype</th>
+                            <th>Most Critical Model</th>
+                            <th>Biggest Challenge</th>
+                            <th>Capital Intensity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Micro-Mobility</strong></td>
+                            <td>Investment Model (fleet capex)</td>
+                            <td>Balancing growth vs. utilization</td>
+                            <td>High (fleet assets)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>B2B SaaS</strong></td>
+                            <td>Revenue Model (growth rate)</td>
+                            <td>CAC payback period</td>
+                            <td>Medium (burn to scale)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DTC Consumer</strong></td>
+                            <td>Cash Model (inventory cycle)</td>
+                            <td>Working capital management</td>
+                            <td>High (inventory)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Service Chain</strong></td>
+                            <td>Cost Model (labor efficiency)</td>
+                            <td>Replication consistency</td>
+                            <td>Low-Medium</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Healthcare Tech</strong></td>
+                            <td>Investment Model (validation + subsidy)</td>
+                            <td>Long sales cycles + device subsidy</td>
+                            <td>Very High</td>
+                        </tr>
+                    </tbody>
+                </table>
+                </div>
+            </section>
 
+            <section class="section">
+                <h2>Look closer</h2>
+                <p>Open the details to see the benchmarks and the decisions you would have to make. Then download the data packet for the one you choose.</p>
                 <div class="archetype-grid">
                     <!-- Archetype 1: Micro-Mobility -->
-                    <div class="archetype-card" onclick="toggleArchetype(this)">
+                    <div class="archetype-card">
                         <div class="archetype-header">
                             <div class="archetype-icon">🛴</div>
                             <div class="archetype-title">
@@ -483,6 +251,11 @@
                             <span class="badge">Asset-Heavy</span>
                             <span class="badge">High Working Capital</span>
                             <span class="badge">B2C</span>
+                        </div>
+
+                        <div class="archetype-actions">
+                            <button type="button" class="btn btn-secondary" aria-expanded="false" onclick="toggleArchetype(this)">Show details</button>
+                            <a href="DataPacket_VeloCity_Mobility.docx" class="btn btn-primary" download>Data packet (Word)</a>
                         </div>
 
                         <div class="archetype-details">
@@ -532,7 +305,7 @@
                     </div>
 
                     <!-- Archetype 2: B2B SaaS -->
-                    <div class="archetype-card" onclick="toggleArchetype(this)">
+                    <div class="archetype-card">
                         <div class="archetype-header">
                             <div class="archetype-icon">💼</div>
                             <div class="archetype-title">
@@ -547,6 +320,11 @@
                             <span class="badge">Software</span>
                             <span class="badge">Subscription Revenue</span>
                             <span class="badge">B2B</span>
+                        </div>
+
+                        <div class="archetype-actions">
+                            <button type="button" class="btn btn-secondary" aria-expanded="false" onclick="toggleArchetype(this)">Show details</button>
+                            <a href="DataPacket_LeadScoreAI_SaaS.docx" class="btn btn-primary" download>Data packet (Word)</a>
                         </div>
 
                         <div class="archetype-details">
@@ -597,7 +375,7 @@
                     </div>
 
                     <!-- Archetype 3: DTC Consumer Brand -->
-                    <div class="archetype-card" onclick="toggleArchetype(this)">
+                    <div class="archetype-card">
                         <div class="archetype-header">
                             <div class="archetype-icon">👕</div>
                             <div class="archetype-title">
@@ -612,6 +390,11 @@
                             <span class="badge">Product</span>
                             <span class="badge">Inventory-Heavy</span>
                             <span class="badge">B2C</span>
+                        </div>
+
+                        <div class="archetype-actions">
+                            <button type="button" class="btn btn-secondary" aria-expanded="false" onclick="toggleArchetype(this)">Show details</button>
+                            <a href="DataPacket_EcoFlow_DTC.docx" class="btn btn-primary" download>Data packet (Word)</a>
                         </div>
 
                         <div class="archetype-details">
@@ -663,7 +446,7 @@
                     </div>
 
                     <!-- Archetype 4: Service Chain -->
-                    <div class="archetype-card" onclick="toggleArchetype(this)">
+                    <div class="archetype-card">
                         <div class="archetype-header">
                             <div class="archetype-icon">🐕</div>
                             <div class="archetype-title">
@@ -678,6 +461,11 @@
                             <span class="badge">Service</span>
                             <span class="badge">Labor-Intensive</span>
                             <span class="badge">B2C</span>
+                        </div>
+
+                        <div class="archetype-actions">
+                            <button type="button" class="btn btn-secondary" aria-expanded="false" onclick="toggleArchetype(this)">Show details</button>
+                            <a href="DataPacket_PamperedPaws_Service.docx" class="btn btn-primary" download>Data packet (Word)</a>
                         </div>
 
                         <div class="archetype-details">
@@ -728,7 +516,7 @@
                     </div>
 
                     <!-- Archetype 5: Healthcare Tech -->
-                    <div class="archetype-card" onclick="toggleArchetype(this)">
+                    <div class="archetype-card">
                         <div class="archetype-header">
                             <div class="archetype-icon">🏥</div>
                             <div class="archetype-title">
@@ -743,6 +531,11 @@
                             <span class="badge">Hardware + Software</span>
                             <span class="badge">B2B2C</span>
                             <span class="badge">Regulated</span>
+                        </div>
+
+                        <div class="archetype-actions">
+                            <button type="button" class="btn btn-secondary" aria-expanded="false" onclick="toggleArchetype(this)">Show details</button>
+                            <a href="DataPacket_VitalConnect_Healthcare.docx" class="btn btn-primary" download>Data packet (Word)</a>
                         </div>
 
                         <div class="archetype-details">
@@ -796,93 +589,8 @@
             </section>
 
             <section class="section">
-                <h2>Assignment Timeline</h2>
-                <div class="timeline">
-                    <h3>Key Deliverables</h3>
-                    <div class="timeline-item">
-                        <div class="timeline-date">Phase 1</div>
-                        <div class="timeline-content">
-                            <h4>Group Formation & Archetype Selection</h4>
-                            <p>Form groups (3-4 students), explore archetypes, submit your top 2 choices. Groups will be assigned archetypes to ensure balanced distribution.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">Phase 2</div>
-                        <div class="timeline-content">
-                            <h4>Milestone 1: Engine Blueprint</h4>
-                            <p><strong>Deliverable:</strong> Visual diagram + narrative showing how your four models interconnect, identifying key drivers and critical assumptions for your chosen archetype.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">Phase 3</div>
-                        <div class="timeline-content">
-                            <h4>Milestone 2: The Functioning Engine</h4>
-                            <p><strong>Deliverable:</strong> Complete Excel model with 5-year projections + assumptions document. Must show all four models and calculate Cash Return on Equity trajectory.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <h2>Comparison Across Archetypes</h2>
-                <p>Understanding how the four models vary across business types:</p>
-                <table class="comparison-table">
-                    <thead>
-                        <tr>
-                            <th>Archetype</th>
-                            <th>Most Critical Model</th>
-                            <th>Biggest Challenge</th>
-                            <th>Capital Intensity</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Micro-Mobility</strong></td>
-                            <td>Investment Model (fleet capex)</td>
-                            <td>Balancing growth vs. utilization</td>
-                            <td>High (fleet assets)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>B2B SaaS</strong></td>
-                            <td>Revenue Model (growth rate)</td>
-                            <td>CAC payback period</td>
-                            <td>Medium (burn to scale)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>DTC Consumer</strong></td>
-                            <td>Cash Model (inventory cycle)</td>
-                            <td>Working capital management</td>
-                            <td>High (inventory)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Service Chain</strong></td>
-                            <td>Cost Model (labor efficiency)</td>
-                            <td>Replication consistency</td>
-                            <td>Low-Medium</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Healthcare Tech</strong></td>
-                            <td>Investment Model (validation + subsidy)</td>
-                            <td>Long sales cycles + device subsidy</td>
-                            <td>Very High</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-
-            <section class="section">
-                <div class="download-section">
-                    <h3>Templates & Resources</h3>
-                    <p>Download the templates and data packets you'll need for your chosen archetype:</p>
-                    <div class="download-buttons">
-                        <a href="Financial_Engine_Template.xlsx" class="btn btn-primary" download>📊 Excel Template - Four Models Framework</a>
-                        <a href="blueprint_template.html" class="btn btn-secondary">📐 Visual Blueprint Template</a>
-                        <a href="templates.html" class="btn btn-secondary">📁 All Templates & Data Packets</a>
-                    </div>
-                    <div class="info-box" style="margin-top: 20px;">
-                        <strong>Note:</strong> Each archetype has a dedicated data packet with market sizing, benchmarks, and cost structure information. Visit the Templates page to download the data packet for your chosen archetype.
-                    </div>
-                </div>
+                <h2>Next step</h2>
+                <p>Once you have an archetype and its data packet, <a href="business_model.html">map the business model</a>.</p>
             </section>
 
             <section class="section">
@@ -895,7 +603,7 @@
                     
                     <details style="margin-bottom: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
                         <summary style="cursor: pointer; font-weight: 600; color: #1e3c72;">How do we divide work across our group?</summary>
-                        <p style="margin-top: 10px;">Each group member can "own" one of the four models, but everyone must understand how they interconnect. For Milestone 1, work together on the blueprint. For Milestone 2, divide model construction but integrate at the end. The assumptions document should reflect collective thinking.</p>
+                        <p style="margin-top: 10px;">Each group member can "own" one of the four models, but everyone must understand how they interconnect. Work together on the business model. Divide up the financial model if that helps, but bring it together at the end. The assumptions note should reflect collective thinking.</p>
                     </details>
                     
                     <details style="margin-bottom: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
@@ -910,27 +618,28 @@
                 </div>
             </section>
         </div>
-    </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Financial Engine - Entrepreneurial Finance Course Materials</p>
+        </div>
+    </footer>
 
     <script>
-        function toggleArchetype(card) {
-            // Remove selected class from all cards
-            const allCards = document.querySelectorAll('.archetype-card');
-            allCards.forEach(c => {
-                if (c !== card) {
-                    c.classList.remove('selected');
-                }
+        function toggleArchetype(button) {
+            const card = button.closest('.archetype-card');
+            const opening = !card.classList.contains('selected');
+
+            document.querySelectorAll('.archetype-card').forEach(c => {
+                const open = c === card && opening;
+                c.classList.toggle('selected', open);
+                const b = c.querySelector('.archetype-actions button');
+                b.setAttribute('aria-expanded', open);
+                b.textContent = open ? 'Hide details' : 'Show details';
             });
-            
-            // Toggle selected state on clicked card
-            card.classList.toggle('selected');
-            
-            // Scroll to card if opening details
-            if (card.classList.contains('selected')) {
-                setTimeout(() => {
-                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-                }, 100);
-            }
+
+            card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
     </script>
 </body>
