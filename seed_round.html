@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structure a Seed Round - Financial Engine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-brand">Financial Engine</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Start Here</a></li>
+                <li><a href="archetype_selector.html">1. Archetypes</a></li>
+                <li><a href="business_model.html">2. Business Model</a></li>
+                <li><a href="financial_model.html">3. Financial Model</a></li>
+                <li><a href="seed_round.html" class="active" aria-current="page">4. Seed Round</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Structure a Seed Round</h1>
+            <p>Fund the journey from today to a working financial engine</p>
+        </div>
+    </header>
+
+    <main class="content-section">
+        <div class="container prose">
+            <p>Your financial model shows where the venture could be in five years. It will not get there on its own money. Now act as its founders and propose a seed round: how much to raise, what it is for, and what you give up in return.</p>
+            <p>Year 5 of your model is the ambition. Work back from it to today.</p>
+
+            <h2>1. Find the total shortfall</h2>
+            <p>Open a copy of your model in the <a href="https://financial-tools-ent.vercel.app/financial-model/" target="_blank" rel="noopener">Financial Model tool</a>. In step 4, set Initial Cash to zero and remove every funding round. The <strong>Funding Gap</strong> is now the cash the whole journey needs.</p>
+            <p>Use the <a href="https://financial-tools-ent.vercel.app/j-curve-explorer/" target="_blank" rel="noopener">J-Curve Explorer</a> to see how the shape changes if revenue arrives six months late. It is a simpler model, so expect a rougher figure.</p>
+
+            <h2>2. Choose the milestone</h2>
+            <p>A seed round does not pay for the whole journey. It pays to reach the next point where the venture is clearly less risky. In the <a href="https://financial-tools-ent.vercel.app/risk-visualizer/" target="_blank" rel="noopener">Risk Visualizer</a>:</p>
+            <ul>
+                <li>tick the milestones the venture has already achieved</li>
+                <li>set a risk and a number of months for each one left, keeping the total within five years</li>
+                <li>note the success probability now, and what it becomes once your seed milestone is reached</li>
+            </ul>
+
+            <h2>3. Set the amount</h2>
+            <p>Go back to your model with the funding removed. Find how far cash has fallen by the month you reach the milestone, using the Cash Flow chart. Add a buffer, because milestones slip and the next round takes months to raise.</p>
+
+            <h2>4. Price the round</h2>
+            <p>Open the <a href="https://financial-tools-ent.vercel.app/vc-valuation/#seed" target="_blank" rel="noopener">Seed Round tab in VC Valuation</a>. Enter your Year 5 revenue, an exit multiple you can defend, the success probability from step 2 and the amount from step 3. The tool gives the share an investor needs, and so the valuation today.</p>
+            <ul>
+                <li><strong>Count risk once.</strong> It is already in the probability, so do not raise the market rate as well.</li>
+                <li><strong>Expect later rounds.</strong> The rest of the shortfall has to come from someone, and they will want a share too.</li>
+                <li><strong>Treat the answer as a range.</strong> Try a cautious and a hopeful case.</li>
+            </ul>
+
+            <h2>5. Check who owns what</h2>
+            <p>Enter the seed round in the <a href="https://financial-tools-ent.vercel.app/cap-table/" target="_blank" rel="noopener">Cap Table</a>, then add the later rounds you expect. See what the founders still own in Year 5, and what each side receives from a modest exit as well as a good one. The $ sign is only a label.</p>
+
+            <h2>Make your proposal</h2>
+            <p>Put the round on one page:</p>
+            <ul>
+                <li>the amount, and the milestone it reaches</li>
+                <li>the pre-money valuation, and the assumption it depends on most</li>
+                <li>the share sold, any option pool, and any liquidation preference</li>
+                <li>what the founders own after the round and in Year 5</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Financial Engine - Entrepreneurial Finance Course Materials</p>
+        </div>
+    </footer>
+</body>
+</html>
